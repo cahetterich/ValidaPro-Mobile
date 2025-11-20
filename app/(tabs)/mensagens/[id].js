@@ -1,10 +1,10 @@
-import { View, Text, StyleSheet, TextInput, Pressable } from "react-native";
-import { useLocalSearchParams, Link } from "expo-router";
-import { ScreenLayout } from "../../components/Layout";
-import { Section } from "../../src/components/Section";
-import { MessageBubble } from "../../src/components/MessageBubble";
-import { colors, spacing } from "../../src/theme/tokens";
-import { mockMessages } from "../../src/data/mockMessages";
+import { Link, useLocalSearchParams } from "expo-router";
+import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import { ScreenLayout } from "../../_components/Layout";
+import { MessageBubble } from "../../../src/components/MessageBubble";
+import { Section } from "../../../src/components/Section";
+import { mockMessages } from "../../../src/data/mockMessages";
+import { colors, spacing } from "../../../src/theme/tokens";
 
 export default function MensagemDetalheScreen() {
   const { id } = useLocalSearchParams();

@@ -1,10 +1,10 @@
 import { View, Text, StyleSheet } from "react-native";
-import { ScreenLayout } from "../../components/Layout";
-import { Section } from "../../src/components/Section";
-import { Card } from "../../src/components/Card";
-import { Pill } from "../../src/components/Badge";
-import { colors, spacing } from "../../src/theme/tokens";
-import { mockAlerts } from "../../src/data/mockAlerts";
+import { ScreenLayout } from "../../_components/Layout";
+import { Section } from "../../../src/components/Section";
+import { Card } from "../../../src/components/Card";
+import { Pill } from "../../../src/components/Badge";
+import { colors, spacing } from "../../../src/theme/tokens";
+import { mockAlerts } from "../../../src/data/mockAlerts";
 
 export default function AlertasScreen() {
   return (

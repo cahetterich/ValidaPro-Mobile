@@ -1,10 +1,10 @@
 import { View, Text, StyleSheet, Pressable } from "react-native";
-import { ScreenLayout } from "../../components/Layout";
-import { Section } from "../../src/components/Section";
-import { Card } from "../../src/components/Card";
-import { Pill } from "../../src/components/Badge";
-import { colors, spacing } from "../../src/theme/tokens";
-import { mockJobs } from "../../src/data/mockJobs";
+import { ScreenLayout } from "../../_components/Layout";
+import { Section } from "../../../src/components/Section";
+import { Card } from "../../../src/components/Card";
+import { Pill } from "../../../src/components/Badge";
+import { colors, spacing } from "../../../src/theme/tokens";
+import { mockJobs } from "../../../src/data/mockJobs";
 
 export default function VagasScreen() {
   return (

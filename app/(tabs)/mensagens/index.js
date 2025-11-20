@@ -1,10 +1,10 @@
-import { View, Text, StyleSheet, Pressable } from "react-native";
 import { Link } from "expo-router";
-import { ScreenLayout } from "../../components/Layout";
-import { Section } from "../../src/components/Section";
-import { Card } from "../../src/components/Card";
-import { colors, spacing } from "../../src/theme/tokens";
-import { mockMessages } from "../../src/data/mockMessages";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import { ScreenLayout } from "../../_components/Layout";
+import { Card } from "../../../src/components/Card";
+import { Section } from "../../../src/components/Section";
+import { mockMessages } from "../../../src/data/mockMessages";
+import { colors, spacing } from "../../../src/theme/tokens";
 
 export default function MensagensScreen() {
   return (

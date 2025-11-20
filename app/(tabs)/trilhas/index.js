@@ -1,11 +1,11 @@
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { Link } from "expo-router";
-import { ScreenLayout } from "../../components/Layout";
-import { Section } from "../../src/components/Section";
-import { Card } from "../../src/components/Card";
-import { ProgressBar } from "../../src/components/ProgressBar";
-import { colors, spacing } from "../../src/theme/tokens";
-import { mockTracks } from "../../src/data/mockTracks";
+import { ScreenLayout } from "../../_components/Layout";
+import { Section } from "../../../src/components/Section";
+import { Card } from "../../../src/components/Card";
+import { ProgressBar } from "../../../src/components/ProgressBar";
+import { colors, spacing } from "../../../src/theme/tokens";
+import { mockTracks } from "../../../src/data/mockTracks";
 
 export default function TrilhasScreen() {
   return (

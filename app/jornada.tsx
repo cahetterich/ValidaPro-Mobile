@@ -1,7 +1,7 @@
 // app/jornada.tsx
 import { Link } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { ScreenLayout } from "../components/Layout";
+import { ScreenLayout } from "./_components/Layout";
 import { Card } from "../src/components/Card";
 import { ProgressBar } from "../src/components/ProgressBar";
 import { Section } from "../src/components/Section";

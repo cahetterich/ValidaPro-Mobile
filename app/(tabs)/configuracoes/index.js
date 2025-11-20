@@ -1,7 +1,7 @@
 import { View, Text, StyleSheet, Switch } from "react-native";
-import { ScreenLayout } from "../../components/Layout";
-import { Section } from "../../src/components/Section";
-import { colors, spacing } from "../../src/theme/tokens";
+import { ScreenLayout } from "../../_components/Layout";
+import { Section } from "../../../src/components/Section";
+import { colors, spacing } from "../../../src/theme/tokens";
 
 export default function ConfiguracoesScreen() {
   return (
